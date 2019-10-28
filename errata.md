@@ -7,6 +7,12 @@
 
 ***
 
+###  p.iii：本文1行め、および8行め
+
+- **誤**：**Transport** Control Protocol
+- **正**：**Transmission** Control Protocol
+
+***
 ## ※以下、第2刷以降は修正済み。
 
 ### p.vii：下から3行め
