@@ -12,6 +12,16 @@
 - **誤**：**Transport** Control Protocol
 - **正**：**Transmission** Control Protocol
 
+###  p.73：図3.4（および第3章内の、動作の流れを示した図版で同様）
+
+- **誤**：
+<img src="https://user-images.githubusercontent.com/1381236/88789954-5ce3ed00-d1d2-11ea-8cba-3b3119d385c3.png" width="320px">
+
+
+- **正**：
+<img src="https://user-images.githubusercontent.com/1381236/88789997-6c633600-d1d2-11ea-9c60-bcd89a8c1ae0.png" width="320px">
+
+
 ***
 ## ※以下、第2刷以降は修正済み。
 
