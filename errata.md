@@ -22,6 +22,12 @@
 <img src="https://user-images.githubusercontent.com/1381236/88789997-6c633600-d1d2-11ea-9c60-bcd89a8c1ae0.png" width="320px">
 
 
+###  p.213：式6.4内
+
+- **誤**：deliveryRate_i
+- **正**：deliveryRate_t
+
+
 ***
 ## ※以下、第2刷以降は修正済み。
 
